@@ -56,8 +56,8 @@ const store = MongoStore.create({
     touchAfter: 24*3600 ,//in second
 });
 
-store.on("error",()=>{
-    console.log("ERROR in MONGO SESSION STORE",err);
+store.on("error", (err) => {
+    console.error("ERROR in MONGO SESSION STORE:", err);
 })
 
 const sessionOptions = {
